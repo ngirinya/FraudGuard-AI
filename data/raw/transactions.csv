@@ -1,0 +1,6 @@
+transaction_id,customer_id,amount,location,transaction_time,payment_method
+TX001,CUST001,5000,Lagos,08:30,Debit Card
+TX002,CUST002,15000,Abuja,09:15,Bank Transfer
+TX003,CUST001,900000,Lagos,14:30,Debit Card
+TX004,CUST003,2500,Port Harcourt,11:45,Mobile Money
+TX005,CUST002,12000,Abuja,16:20,Bank Transfer
